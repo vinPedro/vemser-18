@@ -1,0 +1,28 @@
+Aluno: Pedro Vinicius da Silva Lopes
+Data: 26/20/2026
+
+1-docker pull docker/welcome-to-docker -> Baixa uma imagem do Docker Hub para sua máquina, passando o usuário docker e o nome da imagem que deve ser baixada.
+
+2-docker run --detach --name welcome --publish 8080:80 docker/welcome-to-docker -> Cria e executa um contêiner da imagem do item 1 com o nome welcome, em segundo plano, na porta 8080 do computador para a porta 80 do contêiner.
+
+3-docker rm --force welcome -> Remove de maneira forçada o contêiner welcome. 
+
+4-git clone https://github.com/docker/getting-started-todo-app -> Clona o repositorio git com o endereço de url passado.
+
+5-cd getting-started-todo-app -> Navega para a pasta clonada.
+
+6-docker compose up --build --detach -> Cria as imagens e inicia os serviços definidos no arquivo compose, em segundo plano.
+
+7-docker compose ps -> Lista os contêineres do projeto Compose que está sendo utilizando.
+
+8-docker build --tag vinpedro/getting-started-todo-app . -> Cria a imagem docker do projeto, seguindo o DockerFile e definindo o meu usuário e o nome da imagem, seguiundo o diretorio atual.
+
+9-docker run --detach --name todo --publish 8080:3000 vinpedro/getting-started-todo-app -> Cria e executa um contêiner da imagem vinpedro/getting-started-todo-app, define o nome como "todo", mapeia a porta 8080 do computador e 3000 do contêiner e executa em segundo plano.
+
+10-docker login -> Autentica a minha conta docker hub.
+
+11-docker push vinpedro/getting-started-todo-app -> Envia a imagem vinpedro/getting-started-todo-app no Docker Hub.
+
+12-docker rm --force todo -> Remove de maneira forçada o contêiner todo.
+
+13-docker compose down --volumes -> Interrompe e remove os contêineres e a redes do projeto compose, e os volumes associados.
