@@ -56,8 +56,10 @@ public class Main {
             frota[i] = veiculo;
         }
 
+        System.out.println("Nome da Frota: " + nomeFrota);
         for(Veiculo transporte : frota){
             System.out.println(transporte.toString());
+            System.out.println(" Imposto: " + transporte.calcularImposto());
         }
     }
 }
