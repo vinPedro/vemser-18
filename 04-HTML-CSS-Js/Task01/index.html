@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <title>Página Inicial</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#conteudo-principal" title="Pular a navegação e ir direto ao conteúdo principal">Pular para o conteúdo principal</a>
+    <div>
+
+        <header>
+            <a class="logo" href="index.html" title="Ir para a página inicial">
+                <img src="img/logo.svg" alt="Site" title="Logotipo do Site" width="1024" height="1024">
+            </a>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html" aria-current="page" title="Você está na página inicial">Início</a></li>
+                    <li><a href="pages/contato.html" title="Solicitar cotação ou atendimento ao beneficiário">Contato</a></li>
+                    <li><a href="pages/planos.html" title="Conhecer as modalidades e as carências">Planos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="conteudo-principal" tabindex="-1">
+            <section aria-labelledby="apresentacao">
+                <h1 id="apresentacao">Bem-vindo ao Lifeguard</h1>
+                <p>Somos uma empresa dedicada a oferecer planos de saúde de qualidade, com atendimento próximo e soluções flexíveis para nossos clientes.</p>
+                <p><a href="pages/planos.html" title="Ver modalidades, coberturas e carências">Conheça nossos planos</a></p>
+                <img src="img/familia-medico.png" alt="" title="Ilustração: família em atendimento médico" width="1536" height="1024">
+            </section>
+
+            <section aria-labelledby="acessibilidade">
+                <h2 id="acessibilidade">Recursos de acessibilidade visual</h2>
+                <p>Este site foi projetado com foco visível em todos os controles interativos e respeita a preferência de movimento reduzido configurada no seu sistema operacional.</p>
+            </section>
+
+            <section aria-labelledby="diferenciais">
+                <h2 id="diferenciais">Nossos diferenciais</h2>
+                <ul>
+                    <li>Cobertura ampla e sinal estável</li>
+                    <li>Planos sem fidelidade e sem taxas ocultas</li>
+                    <li>Atendimento disponível em múltiplos canais</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="atendimento">
+                <h2 id="atendimento">Atendimento e emergência</h2>
+                <ul>
+                    <li><a href="pages/contato.html" title="Abrir o formulário de contato">Fale com a nossa equipe</a></li>
+                    <li><a href="tel:0800000000" title="Ligar para a central de atendimento">Central de atendimento: 0800 000 0000</a></li>
+                    <li><a class="emergencia" href="tel:192" title="Ligar para o SAMU (emergência médica)">Emergência médica (SAMU): 192</a></li>
+                    <li><a class="emergencia" href="tel:193" title="Ligar para os Bombeiros">Bombeiros: 193</a></li>
+                    <li><a class="emergencia" href="tel:190" title="Ligar para a Polícia">Polícia: 190</a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <section aria-labelledby="rodape-institucional">
+                <h2 id="rodape-institucional">Institucional</h2>
+                <p>Lifeguard é uma operadora de planos de saúde comprometida com cuidado, transparência e acesso. Registro na ANS: 000000 (substitua pelo número real).</p>
+            </section>
+
+            <section aria-labelledby="rodape-canais">
+                <h2 id="rodape-canais">Canais de atendimento e emergência</h2>
+                <ul>
+                    <li>Central de atendimento: <a href="tel:0800000000" title="Ligar para a central de atendimento">0800 000 0000</a></li>
+                    <li>Ouvidoria: <a href="tel:0800000001" title="Ligar para a ouvidoria">0800 000 0001</a> ou <a href="mailto:ouvidoria@meusite.com.br" title="Enviar e-mail para a ouvidoria">ouvidoria@meusite.com.br</a></li>
+                    <li>Emergência: SAMU <a class="emergencia" href="tel:192" title="Ligar para o SAMU (emergência médica)">192</a>, Bombeiros <a class="emergencia" href="tel:193" title="Ligar para os Bombeiros">193</a>, Polícia <a class="emergencia" href="tel:190" title="Ligar para a Polícia">190</a></li>
+                </ul>
+            </section>
+
+            <p>© <span data-ano>2026</span> Lifeguard. Todos os direitos reservados.</p>
+        </footer>
+
+    </div>
+</body>
+
+</html>

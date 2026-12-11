@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <title>Cotação e Atendimento</title>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal" title="Pular a navegação e ir direto ao conteúdo principal">Pular para o conteúdo principal</a>
+    <header>
+        <a class="logo" href="../index.html" title="Ir para a página inicial">
+            <img src="../img/logo.svg" alt="Meu Site" title="Logotipo do Meu Site" width="1024" height="1024">
+        </a>
+        <nav aria-label="Principal">
+            <ul>
+                <li><a href="../index.html" title="Voltar para a página inicial">Início</a></li>
+                <li><a href="contato.html" aria-current="page" title="Você está na página de contato">Contato</a></li>
+                <li><a href="planos.html" title="Conhecer as modalidades e as carências">Planos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="conteudo-principal" tabindex="-1">
+        <h1 id="titulo-formulario">Cotação e atendimento</h1>
+        <figure>
+            <img src="../img/etapas-atendimento.png" alt="Três etapas do atendimento: 1, preencher o formulário de solicitação; 2, enviar os documentos; 3, receber a proposta do plano de saúde." title="Etapas do atendimento: formulário, documentos e proposta" width="1536" height="1024">
+        </figure>
+        <p>Preencha o formulário para solicitar uma proposta ou falar com nossa equipe de atendimento ao beneficiário. Campos marcados com * são obrigatórios.</p>
+
+        <form action="#" method="post" aria-labelledby="titulo-formulario">
+            <fieldset>
+                <legend>Tipo de solicitação *</legend>
+                <label title="Selecione se deseja contratar um novo plano"><input type="radio" name="tipo" value="cotacao" required> Cotação de plano</label>
+                <label title="Selecione se você já é beneficiário e precisa de ajuda"><input type="radio" name="tipo" value="atendimento"> Atendimento ao beneficiário</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dados do solicitante</legend>
+                <p>
+                    <label for="nome">Nome completo *</label>
+                    <input type="text" id="nome" name="nome" title="Digite seu nome completo, como consta no documento" autocomplete="name" minlength="3" placeholder="Ex.: Maria da Silva" required>
+                </p>
+                <p>
+                    <label for="nascimento">Data de nascimento *</label>
+                    <input type="date" id="nascimento" name="nascimento" title="Informe sua data de nascimento" autocomplete="bday" required>
+                </p>
+                <p>
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" title="Use um e-mail válido que você acesse com frequência" autocomplete="email" placeholder="nome@exemplo.com.br" required>
+                </p>
+                <p>
+                    <label for="telefone">Telefone com DDD *</label>
+                    <input type="tel" id="telefone" name="telefone" title="Informe o telefone com DDD para contato" autocomplete="tel" inputmode="tel" pattern="\(?\d{2}\)?\s?\d{4,5}-?\d{4}" aria-describedby="dica-telefone" required>
+                    <small id="dica-telefone">Ex.: (11) 91234-5678</small>
+                </p>
+                <p>
+                    <label for="cep">CEP *</label>
+                    <input type="text" id="cep" name="cep" title="Informe o CEP da sua residência" inputmode="numeric" autocomplete="postal-code" pattern="\d{5}-?\d{3}" aria-describedby="dica-cep" required>
+                    <small id="dica-cep">Formato: 00000-000</small>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Modalidade de interesse</legend>
+                <p>
+                    <label for="modalidade">Modalidade *</label>
+                    <select id="modalidade" name="modalidade" title="Escolha o tipo de plano que deseja contratar" required>
+                        <option value="">Selecione</option>
+                        <option value="individual">Individual</option>
+                        <option value="familiar">Familiar</option>
+                        <option value="empresarial">Empresarial</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="beneficiarios">Número de beneficiários *</label>
+                    <input type="number" id="beneficiarios" name="beneficiarios" title="Quantidade de pessoas que serão incluídas no plano" min="1" value="1" required>
+                </p>
+                <p>
+                    <label for="idade-beneficiarios">Idades dos beneficiários (separadas por vírgula)</label>
+                    <input type="text" id="idade-beneficiarios" name="idade_beneficiarios" title="Informe a idade de cada beneficiário" pattern="\d{1,3}(\s*,\s*\d{1,3})*" aria-describedby="dica-idades">
+                    <small id="dica-idades">Separe as idades por vírgula, ex.: 35, 8, 4</small>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dados complementares</legend>
+                <p>
+                    <label for="cnpj">CNPJ da empresa (apenas para plano Empresarial)</label>
+                    <input type="text" id="cnpj" name="cnpj" title="Preencha somente se o plano for Empresarial" inputmode="numeric" pattern="\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}" aria-describedby="dica-cnpj">
+                    <small id="dica-cnpj">Somente números, ex.: 00.000.000/0001-00</small>
+                </p>
+                <p>
+                    <label for="carteirinha">Número da carteirinha (apenas para atendimento ao beneficiário)</label>
+                    <input type="text" id="carteirinha" name="carteirinha" title="Número impresso na carteirinha do beneficiário" inputmode="numeric" pattern="\d{6,20}" aria-describedby="dica-carteirinha">
+                    <small id="dica-carteirinha">Somente números, conforme seu cartão</small>
+                </p>
+                <p>
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" title="Conte brevemente sua dúvida ou necessidade" rows="4" placeholder="Descreva sua dúvida ou necessidade (opcional)"></textarea>
+                </p>
+            </fieldset>
+
+            <p>
+                <label title="Marque para autorizar o uso dos seus dados">
+                    <input type="checkbox" name="consentimento" required>
+                    Autorizo o uso dos meus dados para contato e análise da solicitação, conforme a Lei Geral de Proteção de Dados (LGPD). *
+                </label>
+            </p>
+
+            <p>
+                <button type="submit" title="Envia sua solicitação para análise da equipe">Enviar solicitação</button>
+            </p>
+        </form>
+    </main>
+    <footer>
+        <section aria-labelledby="rodape-institucional">
+            <h2 id="rodape-institucional">Institucional</h2>
+            <p>Meu Site Saúde é uma operadora de planos de saúde comprometida com cuidado, transparência e acesso. Registro na ANS: 000000 (substitua pelo número real).</p>
+        </section>
+
+        <section aria-labelledby="rodape-canais">
+            <h2 id="rodape-canais">Canais de atendimento e emergência</h2>
+            <ul>
+                <li>Central de atendimento: <a href="tel:0800000000" title="Ligar para a central de atendimento">0800 000 0000</a></li>
+                <li>Ouvidoria: <a href="tel:0800000001" title="Ligar para a ouvidoria">0800 000 0001</a> ou <a href="mailto:ouvidoria@meusite.com.br" title="Enviar e-mail para a ouvidoria">ouvidoria@meusite.com.br</a></li>
+                <li>Emergência: SAMU <a class="emergencia" href="tel:192" title="Ligar para o SAMU (emergência médica)">192</a>, Bombeiros <a class="emergencia" href="tel:193" title="Ligar para os Bombeiros">193</a>, Polícia <a class="emergencia" href="tel:190" title="Ligar para a Polícia">190</a></li>
+            </ul>
+        </section>
+
+        <p>© <span data-ano>2026</span> Meu Site. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
